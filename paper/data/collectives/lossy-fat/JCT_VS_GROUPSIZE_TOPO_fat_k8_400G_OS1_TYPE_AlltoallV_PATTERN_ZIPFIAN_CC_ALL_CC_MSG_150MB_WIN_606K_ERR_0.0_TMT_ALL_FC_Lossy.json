@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "topology": "fat_k8_400G_OS1",
+    "load_type": "AlltoallV",
+    "workload_pattern": "zipfian",
+    "cc_mode": "ALL_CC",
+    "message_size": "157286400",
+    "message_size_name": "150MB",
+    "window_size": "606000",
+    "window_size_name": "606K",
+    "error_rate": "0.0",
+    "timeout_mode": "ALL",
+    "flow_control": "Lossy",
+    "x_axis": "group_size",
+    "y_metric": "mean_rank_jct_us",
+    "merged_timeout": true
+  },
+  "data_series": [
+    {
+      "load_balancing_mode": "AR",
+      "recovery_mechanism": "IdealTrimming",
+      "timeout_mode": "0",
+      "congestion_control": "DCQCN",
+      "label": "AR / IdealTrimming",
+      "points": [
+        {
+          "group_size": 32,
+          "group_size_name": "32nodes",
+          "jct_us": 5288.301,
+          "all_ranks_jct_us": [
+            5105.943,
+            5133.679,
+            5343.166,
+            5570.416
+          ],
+          "ideal_jct_us": 3145.728
+        },
+        {
+          "group_size": 64,
+          "group_size_name": "64nodes",
+          "jct_us": 5164.734,
+          "all_ranks_jct_us": [
+            5083.102,
+            5246.366
+          ],
+          "ideal_jct_us": 3145.728
+        },
+        {
+          "group_size": 128,
+          "group_size_name": "128nodes",
+          "jct_us": 4236.079,
+          "all_ranks_jct_us": [
+            4236.079
+          ],
+          "ideal_jct_us": 3145.728
+        }
+      ]
+    },
+    {
+      "load_balancing_mode": "AR",
+      "recovery_mechanism": "RTO+GBN",
+      "timeout_mode": "128",
+      "congestion_control": "DCQCN",
+      "label": "AR / RTO+GBN",
+      "points": [
+        {
+          "group_size": 32,
+          "group_size_name": "32nodes",
+          "jct_us": 7279.70075,
+          "all_ranks_jct_us": [
+            7275.078,
+            7277.372,
+            7282.11,
+            7284.243
+          ],
+          "ideal_jct_us": 3145.728
+        },
+        {
+          "group_size": 64,
+          "group_size_name": "64nodes",
+          "jct_us": 5105.780000000001,
+          "all_ranks_jct_us": [
+            5103.716,
+            5107.844
+          ],
+          "ideal_jct_us": 3145.728
+        },
+        {
+          "group_size": 128,
+          "group_size_name": "128nodes",
+          "jct_us": 3899.251,
+          "all_ranks_jct_us": [
+            3899.251
+          ],
+          "ideal_jct_us": 3145.728
+        }
+      ]
+    },
+    {
+      "load_balancing_mode": "AR",
+      "recovery_mechanism": "RTO+GBN",
+      "timeout_mode": "32",
+      "congestion_control": "DCQCN",
+      "label": "AR / RTO+GBN",
+      "points": [
+        {
+          "group_size": 32,
+          "group_size_name": "32nodes",
+          "jct_us": 5625.383,
+          "all_ranks_jct_us": [
+            5434.615,
+            5447.694,
+            5576.928,
+            6042.295
+          ],
+          "ideal_jct_us": 3145.728
+        },
+        {
+          "group_size": 64,
+          "group_size_name": "64nodes",
+          "jct_us": 4411.0215,
+          "all_ranks_jct_us": [
+            4371.325,
+            4450.718
+          ],
+          "ideal_jct_us": 3145.728
+        },
+        {
+          "group_size": 128,
+          "group_size_name": "128nodes",
+          "jct_us": 4673.432,
+          "all_ranks_jct_us": [
+            4673.432
+          ],
+          "ideal_jct_us": 3145.728
+        }
+      ]
+    },
+    {
+      "load_balancing_mode": "AR",
+      "recovery_mechanism": "RTO+GBN",
+      "timeout_mode": "8",
+      "congestion_control": "DCQCN",
+      "label": "AR / RTO+GBN",
+      "points": [
+        {
+          "group_size": 32,
+          "group_size_name": "32nodes",
+          "jct_us": 4647.19475,
+          "all_ranks_jct_us": [
+            4605.069,
+            4645.963,
+            4664.811,
+            4672.936
+          ],
+          "ideal_jct_us": 3145.728
+        },
+        {
+          "group_size": 64,
+          "group_size_name": "64nodes",
+          "jct_us": 7753.5435,
+          "all_ranks_jct_us": [
+            6349.495,
+            9157.592
+          ],
+          "ideal_jct_us": 3145.728
+        },
+        {
+          "group_size": 128,
+          "group_size_name": "128nodes",
+          "jct_us": 7030.541,
+          "all_ranks_jct_us": [
+            7030.541
+          ],
+          "ideal_jct_us": 3145.728
+        }
+      ]
+    },
+    {
+      "load_balancing_mode": "AR",
+      "recovery_mechanism": "RTO+GBN+1/2",
+      "timeout_mode": "2",
+      "congestion_control": "DCQCN",
+      "label": "AR / RTO+GBN+1/2",
+      "points": [
+        {
+          "group_size": 32,
+          "group_size_name": "32nodes",
+          "jct_us": 5752.10125,
+          "all_ranks_jct_us": [
+            5492.776,
+            5587.451,
+            5662.624,
+            6265.554
+          ],
+          "ideal_jct_us": 3145.728
+        },
+        {
+          "group_size": 64,
+          "group_size_name": "64nodes",
+          "jct_us": 6822.148,
+          "all_ranks_jct_us": [
+            6811.067,
+            6833.229
+          ],
+          "ideal_jct_us": 3145.728
+        },
+        {
+          "group_size": 128,
+          "group_size_name": "128nodes",
+          "jct_us": 6174.197,
+          "all_ranks_jct_us": [
+            6174.197
+          ],
+          "ideal_jct_us": 3145.728
+        }
+      ]
+    },
+    {
+      "load_balancing_mode": "ConWeave",
+      "recovery_mechanism": "NAK+SR",
+      "timeout_mode": "0",
+      "congestion_control": "DCQCN",
+      "label": "ConWeave / NAK+SR",
+      "points": [
+        {
+          "group_size": 32,
+          "group_size_name": "32nodes",
+          "jct_us": 52102.012,
+          "all_ranks_jct_us": [
+            52073.504,
+            52082.047,
+            52093.083,
+            52159.414
+          ],
+          "ideal_jct_us": 3145.728
+        },
+        {
+          "group_size": 64,
+          "group_size_name": "64nodes",
+          "jct_us": 53582.276,
+          "all_ranks_jct_us": [
+            52930.97,
+            54233.582
+          ],
+          "ideal_jct_us": 3145.728
+        },
+        {
+          "group_size": 128,
+          "group_size_name": "128nodes",
+          "jct_us": 50061.204,
+          "all_ranks_jct_us": [
+            50061.204
+          ],
+          "ideal_jct_us": 3145.728
+        }
+      ]
+    },
+    {
+      "load_balancing_mode": "ECMP",
+      "recovery_mechanism": "NAK+SR",
+      "timeout_mode": "0",
+      "congestion_control": "DCQCN",
+      "label": "ECMP / NAK+SR",
+      "points": [
+        {
+          "group_size": 32,
+          "group_size_name": "32nodes",
+          "jct_us": 52060.513,
+          "all_ranks_jct_us": [
+            51995.031,
+            52047.21,
+            52073.903,
+            52125.908
+          ],
+          "ideal_jct_us": 3145.728
+        },
+        {
+          "group_size": 64,
+          "group_size_name": "64nodes",
+          "jct_us": 53529.543000000005,
+          "all_ranks_jct_us": [
+            53324.18,
+            53734.906
+          ],
+          "ideal_jct_us": 3145.728
+        },
+        {
+          "group_size": 128,
+          "group_size_name": "128nodes",
+          "jct_us": 48096.059,
+          "all_ranks_jct_us": [
+            48096.059
+          ],
+          "ideal_jct_us": 3145.728
+        }
+      ]
+    }
+  ]
+}

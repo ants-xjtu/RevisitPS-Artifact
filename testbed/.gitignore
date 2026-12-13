@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+*venv*/
+logs/
+data/
+/trace/
+/build/
+/results/
+/runtime/
+/artifact/results/
+/artifact/locks/
+deployment/deployment.local.yaml
+*.discovered.json

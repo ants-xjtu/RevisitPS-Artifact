@@ -1,0 +1,61 @@
+{
+    "metadata": {
+        "topology": "leaf_spine_L8_S16_100G_OS1",
+        "network_load": "80",
+        "flow_control": "Lossless",
+        "load_type": "FbHdp2015",
+        "error_rate": "0.0"
+    },
+    "data_series": [
+        {
+            "load_balancing_mode": "AR",
+            "recovery_mechanism": "RTO+GBN",
+            "pfc_stats": {
+                "total_duration_ns": 3246301,
+                "total_pause_count": 1437,
+                "pause_frequency_per_ms": 38.41991123530014,
+                "simulation_time_ms": 37.402481
+            }
+        },
+        {
+            "load_balancing_mode": "ConWeave",
+            "recovery_mechanism": "NAK+GBN",
+            "pfc_stats": {
+                "total_duration_ns": 13029205,
+                "total_pause_count": 3686,
+                "pause_frequency_per_ms": 78.8890774198486,
+                "simulation_time_ms": 46.723832
+            }
+        },
+        {
+            "load_balancing_mode": "DRILL",
+            "recovery_mechanism": "RTO+GBN",
+            "pfc_stats": {
+                "total_duration_ns": 4012246,
+                "total_pause_count": 1312,
+                "pause_frequency_per_ms": 33.32363425929689,
+                "simulation_time_ms": 39.371456
+            }
+        },
+        {
+            "load_balancing_mode": "ECMP",
+            "recovery_mechanism": "NAK+GBN",
+            "pfc_stats": {
+                "total_duration_ns": 5791374,
+                "total_pause_count": 1881,
+                "pause_frequency_per_ms": 40.86051506145522,
+                "simulation_time_ms": 46.034662
+            }
+        },
+        {
+            "load_balancing_mode": "RPS",
+            "recovery_mechanism": "RTO+GBN",
+            "pfc_stats": {
+                "total_duration_ns": 3575323,
+                "total_pause_count": 1536,
+                "pause_frequency_per_ms": 34.74726892913464,
+                "simulation_time_ms": 44.204913
+            }
+        }
+    ]
+}

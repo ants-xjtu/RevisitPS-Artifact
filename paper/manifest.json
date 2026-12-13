@@ -1,0 +1,554 @@
+{
+  "description": "Panel order, plotting commands and PDF crop boxes (points) for Figures 2\u201316.",
+  "jobs": [
+    {
+      "figure": 4,
+      "command": [
+        "python3",
+        "{plot_root}/main/plot_artifact/lossless/plot_fig04_lossless_dcn_p99_fct.py",
+        "--input-dir",
+        "{data_root}/fig04_lossless_dcn_p99_fct",
+        "--output-dir",
+        "{output_dir}/fig04"
+      ],
+      "audit_dir": "{output_dir}/previews/00-fig04"
+    },
+    {
+      "figure": 5,
+      "command": [
+        "python3",
+        "{plot_root}/main/plot_artifact/lossless/plot_fig05_lossless_ooo_degree.py",
+        "--input-dir",
+        "{data_root}/fig05_lossless_ooo_degree",
+        "--output-dir",
+        "{output_dir}/fig05"
+      ],
+      "audit_dir": "{output_dir}/previews/01-fig05"
+    },
+    {
+      "figure": 6,
+      "command": [
+        "python3",
+        "{plot_root}/main/plot_artifact/lossless/plot_fig06_lossless_pfc_pause_duration.py",
+        "--input-dir",
+        "{data_root}/fig06_lossless_pfc_pause_duration",
+        "--output-dir",
+        "{output_dir}/fig06"
+      ],
+      "audit_dir": "{output_dir}/previews/02-fig06"
+    },
+    {
+      "figure": 9,
+      "command": [
+        "python3",
+        "{plot_root}/main/plot_artifact/lossless/plot_fig09_lossless_queue_per_pfc_event.py",
+        "--input-dir",
+        "{data_root}/fig09_lossless_queue_per_pfc_event",
+        "--output-dir",
+        "{output_dir}/fig09"
+      ],
+      "audit_dir": "{output_dir}/previews/03-fig09"
+    },
+    {
+      "figure": 8,
+      "command": [
+        "python3",
+        "{plot_root}/main/plot_artifact/lossless/plot_fig08_lossless_pfc_incast_degree.py",
+        "--input-dir",
+        "{data_root}/fig08_lossless_pfc_incast_degree",
+        "--output-dir",
+        "{output_dir}/fig08"
+      ],
+      "audit_dir": "{output_dir}/previews/04-fig08"
+    },
+    {
+      "figure": 10,
+      "command": [
+        "python3",
+        "{plot_root}/main/plot_artifact/lossless/plot_fig10_lossless_spine_queue_timeseries.py",
+        "--input-dir",
+        "{data_root}/fig10_lossless_spine_queue_timeseries",
+        "--output-dir",
+        "{output_dir}/fig10"
+      ],
+      "audit_dir": "{output_dir}/previews/05-fig10"
+    },
+    {
+      "figure": 11,
+      "command": [
+        "python3",
+        "{plot_root}/main/plot_artifact/lossy/plot_fig11_lossy_dcn_p99_fct_leafspine.py",
+        "--input-dir",
+        "{data_root}/fig11_lossy_dcn_p99_fct_leafspine",
+        "--output-dir",
+        "{output_dir}/fig11"
+      ],
+      "audit_dir": "{output_dir}/previews/06-fig11"
+    },
+    {
+      "figure": 12,
+      "command": [
+        "python3",
+        "{plot_root}/main/plot_artifact/lossy/plot_fig12_lossy_dcn_p99_fct_fattree.py",
+        "--input-dir",
+        "{data_root}/fig12_lossy_dcn_p99_fct_fattree",
+        "--output-dir",
+        "{output_dir}/fig12"
+      ],
+      "audit_dir": "{output_dir}/previews/07-fig12"
+    },
+    {
+      "figure": 2,
+      "command": [
+        "python3",
+        "{plot_root}/main/plot_sample/plot_testbed_fct_n.py",
+        "{output_dir}/fig02/lossless_n.json"
+      ],
+      "audit_dir": "{output_dir}/previews/08-fig02",
+      "copy_inputs": [
+        [
+          "{data_root}/testbed/websearch/dcqcn_1019_websearch_80/lossless_n.json",
+          "{output_dir}/fig02/lossless_n.json"
+        ]
+      ]
+    },
+    {
+      "figure": 2,
+      "command": [
+        "python3",
+        "{plot_root}/main/plot_sample/plot_testbed_fct_n.py",
+        "{output_dir}/fig02/lossy_n.json"
+      ],
+      "audit_dir": "{output_dir}/previews/09-fig02",
+      "copy_inputs": [
+        [
+          "{data_root}/testbed/websearch/dcqcn_1019_websearch_80/lossy_n.json",
+          "{output_dir}/fig02/lossy_n.json"
+        ]
+      ]
+    },
+    {
+      "figure": 3,
+      "command": [
+        "python3",
+        "{plot_root}/main/plot_sample/plot_testbed_ai_jct_avg.py",
+        "{data_root}/testbed/collective_communication",
+        "--output-dir",
+        "{output_dir}/fig03",
+        "--dcqcn-only",
+        "--normalize"
+      ],
+      "audit_dir": "{output_dir}/previews/10-fig03"
+    },
+    {
+      "figure": 7,
+      "command": [
+        "python3",
+        "{plot_root}/main/plot_sample/plot_sim_ai_jct_avg.py",
+        "{data_root}/collectives/lossless",
+        "-o",
+        "{output_dir}/collectives/lossless-low",
+        "--normalize",
+        "--combined-group",
+        "lossless-low-incast",
+        "--all-combos",
+        "--raw-ytop",
+        "4",
+        "--raw-ystep",
+        "1",
+        "--legend-loc",
+        "upper right"
+      ],
+      "audit_dir": "{output_dir}/previews/11-fig07"
+    },
+    {
+      "figure": 7,
+      "command": [
+        "python3",
+        "{plot_root}/main/plot_sample/plot_sim_ai_jct_avg.py",
+        "{data_root}/collectives/lossless",
+        "-o",
+        "{output_dir}/collectives/lossless-high",
+        "--normalize",
+        "--combined-group",
+        "lossless-high-incast",
+        "--all-combos",
+        "--raw-ytop",
+        "4",
+        "--raw-ystep",
+        "1",
+        "--legend-loc",
+        "upper right"
+      ],
+      "audit_dir": "{output_dir}/previews/12-fig07"
+    },
+    {
+      "figure": 13,
+      "command": [
+        "python3",
+        "{plot_root}/main/plot_sample/plot_sim_ai_jct_avg.py",
+        "{data_root}/collectives/lossy-leaf",
+        "-o",
+        "{output_dir}/collectives/lossy-low",
+        "--normalize",
+        "--combined-group",
+        "lossy-low-incast",
+        "--all-combos",
+        "--raw-ytop",
+        "4",
+        "--raw-ystep",
+        "1",
+        "--legend-loc",
+        "upper right"
+      ],
+      "audit_dir": "{output_dir}/previews/13-fig13"
+    },
+    {
+      "figure": 13,
+      "command": [
+        "python3",
+        "{plot_root}/main/plot_sample/plot_sim_ai_jct_avg.py",
+        "{data_root}/collectives/lossy-fat",
+        "-o",
+        "{output_dir}/collectives/lossy-high",
+        "--normalize",
+        "--combined-group",
+        "lossy-high-incast",
+        "--all-combos",
+        "--raw-ytop",
+        "4",
+        "--raw-ystep",
+        "1",
+        "--legend-loc",
+        "upper right"
+      ],
+      "audit_dir": "{output_dir}/previews/14-fig13"
+    }
+  ],
+  "panels": [
+    {
+      "figure": 2,
+      "source": "fig02/lossless_n_p99_normalized.pdf",
+      "target": "figures/testbed_new/lossless_n_p99_normalized.pdf",
+      "bbox": [
+        8.882,
+        3.212,
+        118.685,
+        85.438
+      ],
+      "output": "fig02a.pdf"
+    },
+    {
+      "figure": 2,
+      "source": "fig02/lossy_n_p99_normalized.pdf",
+      "target": "figures/testbed_new/lossy_n_p99_normalized.pdf",
+      "bbox": [
+        8.882,
+        3.212,
+        118.685,
+        85.438
+      ],
+      "output": "fig02b.pdf"
+    },
+    {
+      "figure": 3,
+      "source": "fig03/cct_norm_np8_dcqcn_lossless.pdf",
+      "target": "figures/testbed/collective_communication/cct_norm_np8_dcqcn_lossless.pdf",
+      "bbox": [
+        8.27,
+        9.476,
+        118.685,
+        86.98
+      ],
+      "output": "fig03a.pdf"
+    },
+    {
+      "figure": 3,
+      "source": "fig03/cct_norm_np8_dcqcn_lossy.pdf",
+      "target": "figures/testbed/collective_communication/cct_norm_np8_dcqcn_lossy.pdf",
+      "bbox": [
+        8.27,
+        9.476,
+        118.685,
+        86.98
+      ],
+      "output": "fig03b.pdf"
+    },
+    {
+      "figure": 4,
+      "source": "fig04/fig04a_lossless_dcn_p99_fct_leafspine_2to1.pdf",
+      "target": "figures/evaluation/fct/21ls_lossless_noincast/DATA_TOPO_leaf_spine_128_100G_OS2_LOAD_80_FC_Lossless_TYPE_AliStorage2019_ERR_0.0_p99.pdf",
+      "bbox": [
+        6.65,
+        5.246,
+        118.685,
+        86.032
+      ],
+      "output": "fig04a.pdf"
+    },
+    {
+      "figure": 4,
+      "source": "fig04/fig04b_lossless_dcn_p99_fct_fattree.pdf",
+      "target": "figures/evaluation/fct/11ft_lossless_incast/DATA_TOPO_fat_k8_100G_OS1_LOAD_80_FC_Lossless_TYPE_AliStorage2019_ERR_0.0_9MB_rtoH4000_L4000_p99.pdf",
+      "bbox": [
+        6.65,
+        5.246,
+        118.685,
+        86.032
+      ],
+      "output": "fig04b.pdf"
+    },
+    {
+      "figure": 5,
+      "source": "fig05/fig05_lossless_ooo_degree.pdf",
+      "target": "figures/evaluation/ooo/OOO_DATA_TOPO_leaf_spine_128_100G_OS2_LOAD_80_FC_Lossless_TYPE_AliStorage2019_ERR_0.0_dist_cdf.pdf",
+      "bbox": [
+        5.984,
+        4.886,
+        118.685,
+        77.5
+      ],
+      "output": "fig05.pdf"
+    },
+    {
+      "figure": 6,
+      "source": "fig06/fig06_lossless_pfc_pause_duration.pdf",
+      "target": "figures/evaluation/pfc_trigger/grouped_pfc_comparison_total_duration_ns.pdf",
+      "bbox": [
+        5.984,
+        4.886,
+        118.685,
+        77.5
+      ],
+      "output": "fig06.pdf"
+    },
+    {
+      "figure": 7,
+      "source": "collectives/lossless-low/combined_leaf_spine_L8_S16_400G_OS1_lossless_norm_grouplossless-low-incast.pdf",
+      "target": "figures/evaluation/ai_workload/400G_11ls/combined_leaf_spine_L8_S16_400G_OS1_lossless_norm_group1.pdf",
+      "bbox": [
+        14.192,
+        2.078,
+        155.776,
+        78.382
+      ],
+      "output": "fig07a.pdf"
+    },
+    {
+      "figure": 7,
+      "source": "collectives/lossless-high/combined_leaf_spine_L8_S16_400G_OS1_lossless_norm_grouplossless-high-incast.pdf",
+      "target": "figures/evaluation/ai_workload/400G_11ls/combined_leaf_spine_L8_S16_400G_OS1_lossless_norm_group3.pdf",
+      "bbox": [
+        9.634,
+        2.078,
+        96.411,
+        78.382
+      ],
+      "output": "fig07b.pdf"
+    },
+    {
+      "figure": 8,
+      "source": "fig08/fig08_lossless_pfc_incast_degree.pdf",
+      "target": "figures/evaluation/pfc_incast/combined_pfc_incast_incast_flows.pdf",
+      "bbox": [
+        -0.082,
+        3.284,
+        121.492,
+        96.04
+      ],
+      "output": "fig08.pdf"
+    },
+    {
+      "figure": 9,
+      "source": "fig09/fig09_lossless_queue_per_pfc_event.pdf",
+      "target": "figures/evaluation/pfc_incast/PFC_INCAST_DATA_TOPO_leaf_spine_L8_S16_100G_OS1_LOAD_80_FC_Lossless_TYPE_AliStorage2019_ERR_0.0_queue_bytes.pdf",
+      "bbox": [
+        -0.082,
+        3.284,
+        121.492,
+        96.04
+      ],
+      "output": "fig09.pdf"
+    },
+    {
+      "figure": 10,
+      "source": "fig10/fig10_lossless_spine_queue_timeseries.pdf",
+      "target": "figures/evaluation/qlen/spine_136_egress_qlen.pdf",
+      "bbox": [
+        13.472,
+        4.004,
+        242.302,
+        85.162
+      ],
+      "output": "fig10.pdf"
+    },
+    {
+      "figure": 11,
+      "source": "fig11/fig11_lossy_dcn_p99_fct_leafspine_DATA_TOPO_leaf_spine_L8_S16_100G_OS1_LOAD_80_FC_Lossy_TYPE_AliStorage2019_ERR_0.0_rtoH320_L100_avg.pdf",
+      "target": "figures/evaluation/fct/11ls_lossy_incast/DATA_TOPO_leaf_spine_L8_S16_100G_OS1_LOAD_80_FC_Lossy_TYPE_AliStorage2019_ERR_0.0_9MB_rtoH320_L100_avg.pdf",
+      "bbox": [
+        6.65,
+        5.246,
+        118.685,
+        86.77
+      ],
+      "output": "fig11a.pdf"
+    },
+    {
+      "figure": 11,
+      "source": "fig11/fig11_lossy_dcn_p99_fct_leafspine_DATA_TOPO_leaf_spine_L8_S16_100G_OS1_LOAD_80_FC_Lossy_TYPE_AliStorage2019_ERR_0.0_rtoH320_L100_p99.pdf",
+      "target": "figures/evaluation/fct/11ls_lossy_incast/DATA_TOPO_leaf_spine_L8_S16_100G_OS1_LOAD_80_FC_Lossy_TYPE_AliStorage2019_ERR_0.0_9MB_rtoH320_L100_p99.pdf",
+      "bbox": [
+        6.65,
+        5.246,
+        118.685,
+        86.77
+      ],
+      "output": "fig11b.pdf"
+    },
+    {
+      "figure": 12,
+      "source": "fig12/fig12a_lossy_dcn_p99_fct_fattree_without_slow_start.pdf",
+      "target": "figures/evaluation/fct/11ft_lossy_incast/DATA_TOPO_fat_k8_100G_OS1_LOAD_80_FC_Lossy_TYPE_AliStorage2019_ERR_0.0_p99.pdf",
+      "bbox": [
+        1.052,
+        5.246,
+        118.685,
+        86.77
+      ],
+      "output": "fig12a.pdf"
+    },
+    {
+      "figure": 12,
+      "source": "fig12/fig12b_lossy_dcn_p99_fct_fattree_with_slow_start.pdf",
+      "target": "figures/evaluation/fct/11ft_lossy_incast/DATA_TOPO_fat_k8_100G_OS1_LOAD_80_FC_Lossy_TYPE_AliStorage2019_ERR_0.0_rtoHNone_LNone_p99.pdf",
+      "bbox": [
+        1.052,
+        5.246,
+        118.685,
+        86.77
+      ],
+      "output": "fig12b.pdf"
+    },
+    {
+      "figure": 13,
+      "source": "collectives/lossy-low/combined_leaf_spine_L8_S16_400G_OS1_lossy_norm_grouplossy-low-incast.pdf",
+      "target": "figures/evaluation/ai_workload/400G_11ls/combined_leaf_spine_L8_S16_400G_OS1_lossy_norm_group2.pdf",
+      "bbox": [
+        13.274,
+        8.126,
+        129.226,
+        86.698
+      ],
+      "output": "fig13a.pdf"
+    },
+    {
+      "figure": 13,
+      "source": "collectives/lossy-high/combined_fat_k8_400G_OS1_lossy_norm_grouplossy-high-incast.pdf",
+      "target": "figures/evaluation/ai_workload/400G_11ft/combined_fat_k8_400G_OS1_lossy_norm_group4.pdf",
+      "bbox": [
+        13.274,
+        8.126,
+        108.144,
+        86.698
+      ],
+      "output": "fig13b.pdf"
+    },
+    {
+      "figure": 14,
+      "source": "fig14/DATA_TOPO_leafspine_L8_S16_100G_AsymBw10pct_R0.5_OS1_LOAD_80_FC_Lossy_TYPE_FbHdp2015_ERR_0.0_rtoH320_L320_p99.pdf",
+      "target": "figures/evaluation/asymmetric/hadoop/DATA_TOPO_leafspine_L8_S16_100G_AsymBw10pct_R0.5_OS1_LOAD_80_FC_Lossy_TYPE_FbHdp2015_ERR_0.0_rtoH320_L320_p99.pdf",
+      "bbox": [
+        3.248,
+        3.212,
+        118.685,
+        87.4
+      ],
+      "output": "fig14a.pdf"
+    },
+    {
+      "figure": 14,
+      "source": "fig14/DATA_TOPO_leafspine_L8_S16_100G_AsymBw10pct_R0.5_OS1_LOAD_80_FC_Lossy_TYPE_FbHdp2015_ERR_0.0_LBCombined_TrimVsRtoGbn_p99.pdf",
+      "target": "figures/evaluation/asymmetric/hadoop/DATA_TOPO_leafspine_L8_S16_100G_AsymBw10pct_R0.5_OS1_LOAD_80_FC_Lossy_TYPE_FbHdp2015_ERR_0.0_LBCombined_TrimVsRtoGbn_p99.pdf",
+      "bbox": [
+        3.248,
+        3.212,
+        118.685,
+        87.4
+      ],
+      "output": "fig14b.pdf"
+    },
+    {
+      "figure": 15,
+      "source": "buffer/hadoop/AR_RTOGBN_leaf_spine_L8_S16_400G_Lossless_bufsz_p99.pdf",
+      "target": "figures/evaluation/400G/hadoop_bufvs/AR_RTOGBN_leaf_spine_L8_S16_400G_Lossless_bufsz_p99.pdf",
+      "bbox": [
+        7.73,
+        0.854,
+        113.846,
+        86.77
+      ],
+      "output": "fig15a.pdf"
+    },
+    {
+      "figure": 15,
+      "source": "buffer/hadoop/AR_RTOGBN_leaf_spine_L8_S16_400G_Lossy_bufsz_p99.pdf",
+      "target": "figures/evaluation/400G/hadoop_bufvs/AR_RTOGBN_leaf_spine_L8_S16_400G_Lossy_bufsz_p99.pdf",
+      "bbox": [
+        7.73,
+        0.854,
+        113.846,
+        86.77
+      ],
+      "output": "fig15b.pdf"
+    },
+    {
+      "figure": 15,
+      "source": "buffer/storage/AR_RTOGBN_fat_k8_400G_Lossless_bufsz_p99.pdf",
+      "target": "figures/evaluation/400G/ali_bufvs/AR_RTOGBN_fat_k8_400G_Lossless_bufsz_p99.pdf",
+      "bbox": [
+        7.73,
+        0.854,
+        113.846,
+        86.77
+      ],
+      "output": "fig15c.pdf"
+    },
+    {
+      "figure": 15,
+      "source": "buffer/storage/AR_RTOGBN_fat_k8_400G_Lossy_bufsz_p99.pdf",
+      "target": "figures/evaluation/400G/ali_bufvs/AR_RTOGBN_fat_k8_400G_Lossy_bufsz_p99.pdf",
+      "bbox": [
+        7.73,
+        0.854,
+        113.846,
+        86.77
+      ],
+      "output": "fig15d.pdf"
+    },
+    {
+      "figure": 16,
+      "source": "buffer/ai/bufsz_fat_k8_lossless_AR_RTOGBN_norm_compact.pdf",
+      "target": "figures/evaluation/400G/ai_bufvs/bufsz_fat_k8_lossless_AR_RTOGBN_norm_compact.pdf",
+      "bbox": [
+        7.946,
+        3.302,
+        118.966,
+        77.558
+      ],
+      "output": "fig16a.pdf"
+    },
+    {
+      "figure": 16,
+      "source": "buffer/ai/bufsz_fat_k8_lossy_AR_RTOGBN_norm_compact.pdf",
+      "target": "figures/evaluation/400G/ai_bufvs/bufsz_fat_k8_lossy_AR_RTOGBN_norm_compact.pdf",
+      "bbox": [
+        7.946,
+        3.302,
+        118.966,
+        77.558
+      ],
+      "output": "fig16b.pdf"
+    }
+  ]
+}

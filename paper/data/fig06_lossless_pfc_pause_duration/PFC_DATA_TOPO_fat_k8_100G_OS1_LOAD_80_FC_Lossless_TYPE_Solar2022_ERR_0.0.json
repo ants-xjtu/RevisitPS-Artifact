@@ -1,0 +1,61 @@
+{
+    "metadata": {
+        "topology": "fat_k8_100G_OS1",
+        "network_load": "80",
+        "flow_control": "Lossless",
+        "load_type": "Solar2022",
+        "error_rate": "0.0"
+    },
+    "data_series": [
+        {
+            "load_balancing_mode": "AR",
+            "recovery_mechanism": "RTO+GBN",
+            "pfc_stats": {
+                "total_duration_ns": 5294318,
+                "total_pause_count": 1942,
+                "pause_frequency_per_ms": 41.196251752033945,
+                "simulation_time_ms": 47.140211
+            }
+        },
+        {
+            "load_balancing_mode": "ConWeave",
+            "recovery_mechanism": "NAK+GBN",
+            "pfc_stats": {
+                "total_duration_ns": 13721445,
+                "total_pause_count": 3548,
+                "pause_frequency_per_ms": 72.30813750032277,
+                "simulation_time_ms": 49.067783
+            }
+        },
+        {
+            "load_balancing_mode": "DRILL",
+            "recovery_mechanism": "RTO+GBN",
+            "pfc_stats": {
+                "total_duration_ns": 5168185,
+                "total_pause_count": 1609,
+                "pause_frequency_per_ms": 33.322571668329445,
+                "simulation_time_ms": 48.285589
+            }
+        },
+        {
+            "load_balancing_mode": "ECMP",
+            "recovery_mechanism": "NAK+GBN",
+            "pfc_stats": {
+                "total_duration_ns": 27331114,
+                "total_pause_count": 7003,
+                "pause_frequency_per_ms": 141.55571448372075,
+                "simulation_time_ms": 49.471687
+            }
+        },
+        {
+            "load_balancing_mode": "RPS",
+            "recovery_mechanism": "RTO+GBN",
+            "pfc_stats": {
+                "total_duration_ns": 5206561,
+                "total_pause_count": 1868,
+                "pause_frequency_per_ms": 41.100646263657524,
+                "simulation_time_ms": 45.449407
+            }
+        }
+    ]
+}

@@ -1,0 +1,6 @@
+scheme,drop_rate_percent,drop_count,config_id
+ECMP (NAK+SR),2.537029,1721540,730448794
+AR (RTO+GBN),17.464534,16320885,979686658
+AR (Packet trimming),1.341391,888375,289598721
+AR (RTO+GBN+Slow Start),0.107151,69681,891762265
+AR (Packet trimming+Slow Start),0.098886,64172,187491735
